@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.11.1](https://github.com/BergBytes/pediment/compare/v6.11.0...v6.11.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* point repo URLs to the BergBytes org ([ad949a2](https://github.com/BergBytes/pediment/commit/ad949a248061babbc0b95a16bce7ad6e60a75232))
+* point repo URLs to the BergBytes org ([#188](https://github.com/BergBytes/pediment/issues/188)) ([4dc036d](https://github.com/BergBytes/pediment/commit/4dc036d7f4c8e72cef5370c451904c9e2956fa3a))
+
 ## [6.11.0](https://github.com/Bergert-Digital/pediment/compare/v6.10.0...v6.11.0) (2026-11-27)
 
 
