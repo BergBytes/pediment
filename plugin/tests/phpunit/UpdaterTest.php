@@ -10,7 +10,7 @@ class UpdaterTest extends \WP_UnitTestCase {
 		$constant   = $reflection->getReflectionConstant( 'REPO_URL' );
 
 		$this->assertNotFalse( $constant, 'Updater::REPO_URL constant should exist.' );
-		$this->assertSame( 'https://github.com/Bergert-Digital/pediment/', $constant->getValue() );
+		$this->assertSame( 'https://github.com/BergBytes/pediment/', $constant->getValue() );
 	}
 
 	public function test_register_method_exists(): void {

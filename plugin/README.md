@@ -10,7 +10,7 @@ tokens, forms and seeding.
 
 ## Install
 
-Upload `pediment-plugin.zip` from the latest [GitHub Release](https://github.com/Bergert-Digital/pediment/releases) via **Plugins → Add New → Upload Plugin**, then activate. It installs as `pediment`; after the first install, updates arrive through the normal wp-admin Updates screen.
+Upload `pediment-plugin.zip` from the latest [GitHub Release](https://github.com/BergBytes/pediment/releases) via **Plugins → Add New → Upload Plugin**, then activate. It installs as `pediment`; after the first install, updates arrive through the normal wp-admin Updates screen.
 
 Upgrading from 3.x: read [Upgrade to 4.0](../docs/client-sites.md#upgrade-to-40) first.
 

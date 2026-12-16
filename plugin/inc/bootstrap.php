@@ -70,7 +70,7 @@ function pediment_bootstrap(): void {
 	// On the plain default, rest_url() routes through ?rest_route=… which needs
 	// no rewrite and works on every SAPI. Real hosting opts into pretty
 	// permalinks via Settings → Permalinks, which flushes correctly there. See
-	// Bergert-Digital/pediment#47.
+	// BergBytes/pediment#47.
 }
 // Deliberately NOT hooked here to after_switch_theme -- see
 // pediment_bootstrap_defer_header_seed() below for why. plugin.php still wires

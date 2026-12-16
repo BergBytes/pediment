@@ -162,7 +162,7 @@ test('external docs use the public marketplace and explicit plugin name', async 
   ];
 
   for (const body of docs) {
-    assert.match(body, /\/plugin marketplace add Bergert-Digital\/pediment/);
+    assert.match(body, /\/plugin marketplace add BergBytes\/pediment/);
     assert.match(body, /\/plugin install pediment@pediment/);
     assert.doesNotMatch(body, /\/plugin marketplace add \.\/client-kit/);
   }

@@ -1,6 +1,6 @@
 # __PEDIMENT_NAME__
 
-A standalone WordPress block theme built on [Pediment](https://github.com/Bergert-Digital/pediment).
+A standalone WordPress block theme built on [Pediment](https://github.com/BergBytes/pediment).
 The design system, blocks, templates and seeding engine ship in the **Pediment plugin**; this repo
 holds only what is specific to __PEDIMENT_NAME__: brand tokens, page content, and the seed manifest.
 
