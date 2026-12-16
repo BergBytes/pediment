@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Pediment
- * Plugin URI:        https://github.com/Bergert-Digital/pediment
+ * Plugin URI:        https://github.com/BergBytes/pediment
  * Description:       The Pediment site engine: Gutenberg blocks, templates, design tokens, forms and seeding for client block themes.
  * x-release-please-start-version
  * Version:           6.11.0

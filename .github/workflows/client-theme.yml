@@ -4,7 +4,7 @@ name: Client theme CI
 #
 #   jobs:
 #     seed:
-#       uses: Bergert-Digital/pediment/.github/workflows/client-theme.yml@main
+#       uses: BergBytes/pediment/.github/workflows/client-theme.yml@main
 #
 # One copy of these checks lives here so a fix reaches every client site without
 # anyone editing N repos — the copy-paste pattern the dev-flow review diagnosed.
@@ -28,6 +28,6 @@ jobs:
         with:
           node-version: "22"
 
-      - uses: Bergert-Digital/pediment/.github/actions/seed-check@main
+      - uses: BergBytes/pediment/.github/actions/seed-check@main
         with:
           theme-path: ${{ inputs.theme-path }}

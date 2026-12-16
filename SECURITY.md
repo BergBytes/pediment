@@ -10,7 +10,7 @@ through the normal wp-admin Updates screen once a fixed release is out.
 Do not open a public issue for a security problem.
 
 Report it privately through GitHub:
-[Report a vulnerability](https://github.com/Bergert-Digital/pediment/security/advisories/new).
+[Report a vulnerability](https://github.com/BergBytes/pediment/security/advisories/new).
 
 Include the affected version, the steps to reproduce, and the impact you
 expect. We confirm the report within five working days, and we tell you when

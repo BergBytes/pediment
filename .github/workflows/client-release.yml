@@ -4,7 +4,7 @@ name: Client theme release
 #
 #   jobs:
 #     release:
-#       uses: Bergert-Digital/pediment/.github/workflows/client-release.yml@main
+#       uses: BergBytes/pediment/.github/workflows/client-release.yml@main
 #       with:
 #         tag: ${{ github.ref_name }}
 
@@ -31,7 +31,7 @@ jobs:
       - name: Check out Pediment's tooling
         uses: actions/checkout@v4
         with:
-          repository: Bergert-Digital/pediment
+          repository: BergBytes/pediment
           ref: main
           path: .pediment-tools
           sparse-checkout: tools

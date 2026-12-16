@@ -35,7 +35,7 @@ export const TOKENS = Object.freeze([
 /** The kit's launch checklist; every scaffolded repo gets its own copy as docs/launch.md. */
 export const LAUNCH_CHECKLIST = fileURLToPath(new URL('../shared/launch-checklist.md', import.meta.url));
 
-const RELEASE_BASE = 'https://github.com/Bergert-Digital/pediment/releases';
+const RELEASE_BASE = 'https://github.com/BergBytes/pediment/releases';
 /** Files copied verbatim — token replacement would corrupt them. */
 const BINARY = /\.(png|jpe?g|gif|webp|avif|ico|woff2?|ttf|otf|zip|pdf)$/i;
 

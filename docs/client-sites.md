@@ -23,7 +23,7 @@ client developer never clones it.
 Install the developer kit once in Claude Code:
 
 ```text
-/plugin marketplace add Bergert-Digital/pediment
+/plugin marketplace add BergBytes/pediment
 /plugin install pediment@pediment
 ```
 
@@ -184,7 +184,7 @@ Nothing updates it afterwards either: `tools/stamp-theme-version.mjs` (run by th
 workflow on a pushed tag) only stamps the theme's own top-level `version` and `style.css`
 `Version:` header, never this block. To check for drift, compare `pediment.plugin` against the
 plugin version actually active in wp-admin (Plugins list) or the latest
-`Bergert-Digital/pediment` release — a stale value here means the site hasn't been re-scaffolded
+`BergBytes/pediment` release — a stale value here means the site hasn't been re-scaffolded
 or manually checked against a newer plugin release recently, not that anything is broken.
 
 ## Day-two work
@@ -304,14 +304,14 @@ Pediment 4.0 is a breaking release. On each site, in this order:
    4.x the legacy `pediment/*` presentation blocks still render, but the
    inserter hides them. 5.0 removes them (see "Upgrade to 5.0"), and 6.0
    removes the converter (see "Upgrade to 6.0"). The 5.0 converter guide
-   ([convert.md at v5.0.0](https://github.com/Bergert-Digital/Pediment/blob/v5.0.0/docs/convert.md)) has the full order for a production site.
+   ([convert.md at v5.0.0](https://github.com/BergBytes/pediment/blob/v5.0.0/docs/convert.md)) has the full order for a production site.
 
    On admin-only hosting you cannot change the revision limit yourself. If the
    preview reports that revisions are disabled or limited to fewer than 2,
    ask the host or the site's developer to raise `WP_POST_REVISIONS` in
    `wp-config.php` (to 2 or more, or remove the limit). Do not convert until
    then: without a backup revision the converter skips the page
-   ([convert.md at v5.0.0](https://github.com/Bergert-Digital/Pediment/blob/v5.0.0/docs/convert.md), "Results").
+   ([convert.md at v5.0.0](https://github.com/BergBytes/pediment/blob/v5.0.0/docs/convert.md), "Results").
 4. **Know what changed in seeding.** `wp pediment seed` and "Apply plan" are
    bootstrap-only now: they add what is missing (pages, menus, media, missing
    language tags, empty reading settings) and never change a page, menu,
@@ -347,13 +347,13 @@ they work on admin-only hosting.
    legacy blocks. The preview must list no posts. It covers pages, posts,
    drafts, private posts, synced patterns and templates. If it lists posts,
    convert them first (step 3 of "Upgrade to 4.0" and
-   [convert.md at v5.0.0](https://github.com/Bergert-Digital/Pediment/blob/v5.0.0/docs/convert.md)).
+   [convert.md at v5.0.0](https://github.com/BergBytes/pediment/blob/v5.0.0/docs/convert.md)).
 2. **Check the client theme's patterns.** The seeder writes a pattern file
    as it is. A page seeded from a pattern that still holds a legacy block
    renders it empty, and `pediment-check-page` reports it as an error. The
    site's developer
    converts the pattern files in the client repo first
-   (`wp pediment convert --patterns=…`, see [convert.md at v5.0.0](https://github.com/Bergert-Digital/Pediment/blob/v5.0.0/docs/convert.md),
+   (`wp pediment convert --patterns=…`, see [convert.md at v5.0.0](https://github.com/BergBytes/pediment/blob/v5.0.0/docs/convert.md),
    "Pattern files") and releases the theme. Then upload the new theme zip
    ("Deploying").
 3. **Update the plugin.** wp-admin → Plugins → update Pediment (or upload
@@ -393,7 +393,7 @@ below need wp-admin only.
    convert them first ("Upgrade to 5.0").
 2. **A site on 4.x or older** updates to 5.x first. Download
    `pediment-plugin.zip` from the
-   [v5.0.0 release](https://github.com/Bergert-Digital/Pediment/releases/tag/v5.0.0),
+   [v5.0.0 release](https://github.com/BergBytes/pediment/releases/tag/v5.0.0),
    upload it (Plugins → Add New → Upload), and follow "Upgrade to 5.0", step 1
    included. Only then update to 6.x.
 3. **Check the client theme.** A theme that calls `add_filter(
@@ -439,7 +439,7 @@ it. The order:
      loaded. Do the two steps back to back, or under maintenance mode.
    - Pediment 5 has no legacy blocks, and Pediment 6 has no converter. Install
      Pediment 5.x from the
-     [v5.0.0 release](https://github.com/Bergert-Digital/Pediment/releases/tag/v5.0.0)
+     [v5.0.0 release](https://github.com/BergBytes/pediment/releases/tag/v5.0.0)
      for this move, not 6.x. The parent theme's pages stay empty or unstyled
      after the plugin is active, until you convert them (Settings → Pediment
      Theme → Convert legacy blocks, see "Upgrade to 5.0"). Then update to 6.x

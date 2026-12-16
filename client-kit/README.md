@@ -10,7 +10,7 @@ repositories. The kit is installed once in Claude Code and is not copied into cl
 In Claude Code, from any directory:
 
 ```text
-/plugin marketplace add Bergert-Digital/pediment
+/plugin marketplace add BergBytes/pediment
 /plugin install pediment@pediment
 ```
 
@@ -56,6 +56,6 @@ override is not part of external onboarding.
 
 Before release, run `npm run test:kit`, `claude plugin validate . --strict`, and add the repository
 root as a local-scope marketplace from a disposable directory. After release, repeat installation
-with `Bergert-Digital/pediment`, run `/pediment:start` outside the monorepo, and require a second
+with `BergBytes/pediment`, run `/pediment:start` outside the monorepo, and require a second
 `npm run seed:plan` to report `0 to write`. The exact commands and cleanup guards live in the
 approved implementation plan.
